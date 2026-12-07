@@ -1495,6 +1495,10 @@
     "tmdb_id": "1361774",
     "type": "Movie"
   },
+  "0972a6a2-4a8b-4eab-8b24-11f28325f6f8": {
+    "tmdb_id": "281722",
+    "type": "Show"
+  },
   "097e971d-8490-4a16-b977-d0c9d53e1f21": {
     "tmdb_id": "9397",
     "type": "Movie"
@@ -6839,6 +6843,10 @@
   "2e380cc9-8cac-4397-93fd-02953771e23d": {
     "tmdb_id": "14191",
     "type": "Movie"
+  },
+  "2e3dfd6e-e8df-489f-b149-bc45e2bc0117": {
+    "tmdb_id": "302987",
+    "type": "Show"
   },
   "2e46f0f1-b1c4-4981-b566-39e95c8220c8": {
     "tmdb_id": "1429743",
@@ -14782,6 +14790,10 @@
   },
   "64e82dc5-b3a1-4f8c-b53a-6fc0093abb9b": {
     "tmdb_id": "221913",
+    "type": "Show"
+  },
+  "64f0be20-c08e-4a0b-a26c-2089469f014c": {
+    "tmdb_id": "258862",
     "type": "Show"
   },
   "64f6184b-ab4a-4e4e-a815-5c1a8f939d86": {
