@@ -2748,7 +2748,7 @@
     "type": "Movie"
   },
   "0b94804c-f867-40e3-861b-3246fdb359ad": {
-    "retries": 1,
+    "retries": 2,
     "tmdb_id": null,
     "type": "Movie"
   },
@@ -24534,7 +24534,7 @@
     "type": "Show"
   },
   "6f7286f1-7ada-4d84-a973-77eee914e816": {
-    "retries": 1,
+    "retries": 2,
     "tmdb_id": null,
     "type": "Movie"
   },
@@ -56823,7 +56823,7 @@
     "type": "Movie"
   },
   "fea4f7eb-88bc-4846-bea1-be61c59482b3": {
-    "retries": 2,
+    "retries": 3,
     "tmdb_id": null,
     "type": "Movie"
   },
