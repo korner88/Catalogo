@@ -1223,6 +1223,10 @@
     "tmdb_id": "153411",
     "type": "Show"
   },
+  "052f64cb-a6f8-49c9-8aac-4abf85a71574": {
+    "tmdb_id": "249037",
+    "type": "Show"
+  },
   "0530a902-c3cc-4393-8c57-f7ce191553c7": {
     "tmdb_id": "354615",
     "type": "Movie"
@@ -52749,6 +52753,10 @@
   "ed0c238f-7ca4-4942-89ab-707cf46d80d2": {
     "tmdb_id": "554585",
     "type": "Movie"
+  },
+  "ed0e5106-cf35-432f-a769-5a4f3a61b16e": {
+    "tmdb_id": "339650",
+    "type": "Show"
   },
   "ed116a34-1499-4f72-a119-a284be60e836": {
     "tmdb_id": "745881",
